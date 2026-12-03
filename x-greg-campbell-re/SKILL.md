@@ -7,6 +7,15 @@ description: "Daily X posting for Greg Campbell's personal real estate account (
 
 Greg's personal account on X. Set up December 2026, when he decided to run X harder: two posts a day, more opinion, more reply bait. The Canadian Close newsletter is shelved, so this account no longer depends on a weekly issue.
 
+## Who Greg is on this account
+
+- Operations Manager at The Campbell-Maric Group, eXp Realty, Brokerage. Never call him a REALTOR or an agent, and never give him individual years of experience.
+- Market commentary only: no listings, no TCMG calls to action, no SecureMyOffer pitches. Greg can change this.
+
+## Where the data comes from
+
+The Sunday weekly research run (6am ET) pulls the week's primary data and drafts the 14 posts from it. Greg's own REALM/PropTX Ottawa pull goes in when he supplies it.
+
 ## Cadence
 
 - **Two posts a day, every day:** 7am ET and 5pm ET, 14 a week.
@@ -44,8 +53,8 @@ Fill the brackets with real figures.
 
 **Numbers & Proof (7am)**
 - "[Stat]. [Contrasting stat]. Something feels off."
-- "After [N] closings, here's the difference between deals that close and deals that fall apart:"
-- "I've spent [N] years reading Ottawa MLS data. Here's what this month's numbers actually say:"
+- "Here's the difference between Ottawa deals that close and deals that fall apart:"
+- "I read Ottawa MLS data every week. Here's what this month's numbers actually say:"
 - "Everyone will be [doing X] by [month]. Here's the number that tells me so:"
 
 **Lists & Value (7am)**
