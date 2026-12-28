@@ -39,7 +39,7 @@ t_node=next(n for n in nt.nodes if n.type=='TEX_ENVIRONMENT');base=E.copy();last
 def sweep(f):
     global last
     t=f/FPS;p=(t-2.7)/1.35
-    if 0<p<1:
+    if 0<p<1.26:
         c=-15+30*p;d=u-(c+ .55*v);d=(d+180)%360-180
         Z=base+ (2.6*np.exp(-(d/1.5)**2)+.5*np.exp(-((d+4.5)/.7)**2))*(abs(v)<25)
         key=f
