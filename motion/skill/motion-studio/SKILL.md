@@ -25,7 +25,7 @@ These are the shared rules for every motion video, whatever the brand. The full 
 1. Watch a review render. Check fonts, caption sync and anything clipped at the edges.
 2. Choose the Instagram and Facebook cover: a title frame, never blank or mid-animation (usually 2–3 s in). Set it in Metricool as `videoCoverMilliseconds`.
 3. Name the file `<brand>-<topic>-<ratio>.mp4` (for example `tcmg-test-the-commute-9x16.mp4` or `smo-sold-isnt-closed-9x16.mp4`) and store it in the brand's Dropbox video folder.
-4. Schedule from Dropbox: make a temporary download link, pass it as the post's media, and confirm the copy Metricool stored is the same file size. Stories reuse the Reel's stored file.
+4. Schedule from Dropbox: make a temporary download link, pass it as the post's media, and confirm the copy Metricool stored is the same file size. Stories reuse the Reel's stored file. SMO blog promo Stories are always drafts (`draft: true`, `autoPublish: false`), handed over with the blog URL, because Greg adds the music and link sticker and publishes them himself.
 5. When replacing a video in a scheduled post, change only the media. Keep the caption, title, cover, time and AI label.
 
 ## Brand profiles

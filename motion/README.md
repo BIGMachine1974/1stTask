@@ -72,6 +72,7 @@ New series for other brands slot in here.
 4. **Get the video into Metricool.** Make a Dropbox temporary download link for the file and pass it as `media`. Metricool copies it to its own storage.
    - Confirm the stored file is the same size (`curl -sI <static.metricool.com url>`).
    - Stories can reuse the Reel's stored URL, so there's no second upload.
+   - **SMO blog promo Stories are never auto-published.** Schedule them as drafts (`draft: true`, `autoPublish: false`) and give Greg the blog URL for each. He adds the music and link sticker in Instagram and publishes them himself.
 5. **Replacing a scheduled video:** update the post with the full original content. Change only `media`, and keep the caption, title, cover, time and `isAiGenerated`.
 
 ## Brand profiles
